@@ -2,7 +2,7 @@
 
 [![Tests](https://github.com/whyisomi/honeypot/actions/workflows/test.yml/badge.svg)](https://github.com/whyisomi/honeypot/actions/workflows/test.yml)
 
-![Пример работы honeypot](docs/terminal-v2.png)
+![Пример работы honeypot](docs/demo.gif)
 
 Учебный honeypot на чистом Python: фейковая страница логина и SSH-баннерный слушатель,
 которые собирают, кто и как стучится, — IP, логины, User-Agent сканеров и первые байты TCP-клиента.
@@ -53,5 +53,5 @@ python3 -m unittest -v
 ```
 honeypot.py     — HTTP-ловушка логина, TCP-баннер, JSONL-лог, сводка
 test_honeypot.py — тесты HTTP-ловушки и TCP-баннера на эфемерных портах
-docs/terminal-v2.png — скриншот демо-прогона
+docs/demo.gif — скриншот демо-прогона
 ```
